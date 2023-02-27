@@ -1,12 +1,14 @@
-This page contains a list of the requirements for the Inclu application, described as user stories. 
+This page contains a list of the requirements for the Inclu application: 
 
-**Recognition requirements**
+**Application requirements**
 
 * As a blind person, I want to use my smartphone camera to recognize my surroundings, so that I can better understand what surrounds me when I am navigating in an indoor building.
 
-* The recognition algorithm should be able to recognize relevant zones in indoor buildings, and provide audio feedback of where the user is pointing their phone. 
+* The recognition algorithm shall be able to recognize relevant zones in indoor buildings, and provide audio feedback of where the user is pointing their phone. 
 
-* The user should hold their smartphone with his hand and point the smartphone back camera to the environment. 
+* The user shall hold their smartphone with his hand and point the smartphone back camera to the environment. 
+
+* As a blind person, I want a clean user interface with the minimum amount of controls as possible, so that I can more easily use the app. 
 
 
 
@@ -17,4 +19,3 @@ This page contains a list of the requirements for the Inclu application, describ
 * As a blind person, I want to be able to use the application in iOS and Android smartphones released on or after 2021.   
 
 * As a blind person, I want to access the application in Google Chrome in Android smartphones and Safari in iOS smartphones. 
-
