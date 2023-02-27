@@ -23,5 +23,8 @@ This page contains a list of the requirements for the Inclu application:
 
 **Environment recognition logic**
 
-The environment recognition algorithm analysis 
+The environment requirement algorithm used in the application assumes that an indoor building can be split into zones and that each zone can have zero or more relevant points of interest, and attempts to analyze video frames to understand if the user is in in a given zone and/or pointing the phone camera to any relevant point of interest.
 
+The following image shows a representation of the interior of a building as seen by the algorithm:
+
+![alt text](https://github.com/AfonsoCunha/Inclu/blob/main/Docs/Images/building-seen-by-algorithm.png?raw=true)
