@@ -19,3 +19,9 @@ This page contains a list of the requirements for the Inclu application:
 * As a blind person, I want to be able to use the application in iOS and Android smartphones released on or after 2021.   
 
 * As a blind person, I want to access the application in Google Chrome in Android smartphones and Safari in iOS smartphones. 
+
+
+**Environment recognition logic**
+
+The environment recognition algorithm analysis 
+
