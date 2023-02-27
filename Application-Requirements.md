@@ -28,3 +28,9 @@ The environment requirement algorithm used in the application assumes that an in
 The following image shows a representation of the interior of a building as seen by the algorithm:
 
 ![alt text](https://github.com/AfonsoCunha/Inclu/blob/main/Docs/Images/building-seen-by-algorithm.png?raw=true)
+
+Considering the logic described above, the application can use a classification algorithm to extract information from the video frames and understand where the user is located and to what the user is pointing. 
+
+
+
+
