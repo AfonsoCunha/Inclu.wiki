@@ -45,6 +45,7 @@ _As a blind person, I want a clean user interface with the minimum amount of con
 **Acceptance criteria:**
 * The application makes use of device sensors to attempt to infer informations needed for the operation without explicitly requesting the user to input information whenever possible. E.g., the application attempts to obtain the user GPS location to avoid asking the user to type his location. 
 * The user interface follows WCAG 2.1 guidelines for level AA. Given the unconventional nature of this application, some deviations to this standard are allowed, but UX tests need to be performed with the target users of the application.
+* The language of user interface is Portuguese. 
 
 **Mockups:**
 
