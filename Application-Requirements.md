@@ -33,9 +33,8 @@ The following image shows a representation of the interior of a building as seen
 Considering the logic described above, the application can use a classification algorithm to extract information from the video frames and understand where the user is located and to what the user is pointing.
 
 Potencial limitations:
-* 1
-* 2
-* 3
+* Areas with distinguishable visual features may be difficult to recognise (e.g., it may be difficult to distinguish two white and identical corridors) 
+* Large camera obstructions may significantly reduce recognition accuracy 
 
 
 # User Interface (UI) requirements 
