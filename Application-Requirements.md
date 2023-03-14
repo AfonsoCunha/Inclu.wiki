@@ -49,6 +49,8 @@ _As a blind person, I want a clean user interface with the minimum amount of con
 
 **Mockups:**
 
+<img width="1098" alt="Screenshot 2023-03-14 at 21 41 54" src="https://user-images.githubusercontent.com/57078381/225146318-c492ce8a-7e5f-4050-82e8-bf4c7698475a.png">
+
 
 
 
