@@ -4,6 +4,8 @@
 
 # Test conditions
 
+* Test participants
+
 # Methodology
 
 # Results
