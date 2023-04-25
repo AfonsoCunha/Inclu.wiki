@@ -1,5 +1,3 @@
-# Executive summary
-
 # Test objectives
 
 * Evaluate the effectiveness of the environment recognition: one of the main objectives of the UX test is to assess how well the feature actually works. This can be accomplished by observing how accurately the application identifies and communicates environmental cues to the user.
