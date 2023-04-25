@@ -23,10 +23,10 @@ The participants in this UX test were two non-visually impaired adults. Particip
 The following activities where carried out:
 * Explain to the test participants what the application is intended to do 
 * Ask the test participants to use the application and actively observe them as they do the following:
-** Starting in Rua 1º de Dezembro, enter the train station.
-** Locate the ticketing area
-** Enter the train platform
-** Exit the station through the metro access.
+  * Starting in Rua 1º de Dezembro, enter the train station.
+  * Locate the ticketing area
+  * Enter the train platform
+  * Exit the station through the metro access.
 * Brief discussion with test participants about the experience and areas of improvement. 
 
 # Results
