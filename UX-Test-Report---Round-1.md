@@ -34,6 +34,8 @@ The following activities where carried out:
 2. Test participants complained about receiving incorrect information when pointing the smartphone to the floor (happened twice with Participant A and once with Participant B).
 3. Both test participants said it would be better that the initial audio information about the zone where the user is located is not interrupted suddenly because the user pointed the smartphone to another item of interest. 
 4. Both test participants suggested it would be better if they do not have to select the location they are in (i.e., Rossio Train Station) to start the experience. It would be better if the application automatically detects it. 
+5. Both participants commented that the app is fast recognizing targets.
+
 
 # Action plan
 
