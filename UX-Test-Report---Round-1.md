@@ -14,7 +14,7 @@
 
 The tests were carried out at the Rossio Train Station on March 12, 2023, between 3pm and 4:30pm.
 
-* Test participants
+# Test participants
 
 The participants in this UX test were two non-visually impaired adults. Participant A is male and is 24 years old. Participant B is female and 28 years old.
 
