@@ -23,18 +23,17 @@ The participant is a person from ACAPO ([Associação dos Cegos e Amblíopes de 
 # Methodology
 
 The following activities where carried out:
-* Explain to the test participants what the application is intended to do 
-* Ask the test participants to use the application and actively observe them as they do the following:
-  * Starting in Rua 1º de Dezembro, enter the train station.
-  * Locate the ticketing area
-  * Enter the train platform
-  * Exit the station through the metro access.
-* Brief discussion with test participants about the experience and areas of improvement. 
+* Explain to the test participants what the application is intended to do;
+* Ask the test participants to use the application and freely explore the train station.
 
 # Results
-1. 
-
-
+1. The recognition accuracy was assessed to be approximately 90%. The test participant commented that although the application appears to be working properly occasionally there are some gaps on recognition accuracy.
+2. The test participant suggested that additional recognition targets are added to the application. The intention behind these targets was not to improve navigation but to provide historical/cultural information about some itens of historical/cultural relevance (e.g., statues).
+3. The test participant suggested that additional information is added to the audios, in order to warn users about the existence of steps/stairs.
+4. The test participant suggested that he considers the Rossio Train Station quite complex in terms of navigation for the blind, due to the building architecture. He also suggested that this application is applied to the Transportation Interface of Cais do Sodré, since it involves multiple transportation means (i.e., boat, train, subway).
 
 # Action plan
-
+* Point 1 was improved since the first round of testing. Further improvements are difficult to define but we will continue to explore options to further improve the recognition accuracy.
+* Point 2 is considered to be out-of-scope for the current application, since the focus is to provide information for better nevigation.
+* Point 3 will be added to the development activities. 
+* Regarding point 4, we will attempt to obtain the necessary approvals to apply Inclu to the Transportation Interface of Cais do Sodré.
