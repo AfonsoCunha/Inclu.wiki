@@ -13,7 +13,7 @@ The application was developed in a way to not require a backend server to functi
 
 The user interface is designed to be intuitive and easy to use, with a focus on simplicity and clarity, with high-contrast elements to enable visually impaired users to access information more easily
 
-# User interface: 
+# User interface
 
 The user interface is designed to be intuitive and easy to use, with a focus on simplicity and clarity, with high-contrast elements to enable visually impaired users to access information more easily
 
