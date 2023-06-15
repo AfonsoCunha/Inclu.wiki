@@ -21,8 +21,30 @@ The interface is designed to be intuitive and easy to use, with large buttons an
 
 # Space recognition
 
-# Data processing and storage
+The environment requirement algorithm used in the application assumes that an indoor building can be split into zones and that each zone can have zero or more relevant items of interest. The application then provides audio information for each zone and for each item of interest. 
 
-# Audio content delivery
+The space recognition algorithm attempts to analyze video frames to understand if the user is in in a given zone and/or pointing the smartphone camera to any relevant point of interest.
+
+The following image shows a representation of the interior of a building as seen by the algorithm:
+
+![alt text](https://github.com/AfonsoCunha/Inclu/blob/main/Docs/Images/building-seen-by-algorithm.png?raw=true)
+
+The items (blue boxes) represent a given point of interest that should trigger audio information.  
+The zones an abstract representation of a given area that may contain several items. 
+The orange squares represent areas of interest that are recognizable by the algorithm just for the purpose of identifying the zone where a user is. These areas of interest do not trigger any specific audio information but may trigger audio information for the zone.
+
+The audio delivery logic follows two main rules:
+* If a point of interest is detected, and it is the first time something in the zone the point of interest is located is detected, play the audio for that zone.
+* If an item is detected, and it is not the first time something in the zone the item is located is detected, play the audio for that item.
+
+# Data storage
+
+The application does not store any data from the user. All video frames are analyzed in the user device and released from memory immediately after the analysis is complete.
+
+The only data that is relevant for this project is the data related to the training of the image recognition models used in the application.
+This data consists of hundreds of videos each representing a point of interest that is recognizable by the recognition model. 
+
+This data is available for download on XYZ.
+For a given location (e.g., Cais do Sodré Transportation Terminal), each recognizable point of interest is given an Id, which is the name of the folder where the videos of that point of interest are stored. This Id corresponds to the Id in the file views.json.
 
 # Conclusion and future work
