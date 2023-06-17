@@ -37,14 +37,22 @@ The audio delivery logic follows two main rules:
 * If a point of interest is detected, and it is the first time something in the zone the point of interest is located is detected, play the audio for that zone.
 * If an item is detected, and it is not the first time something in the zone the item is located is detected, play the audio for that item.
 
+The image recognition model is a standard image classification model. The model is capable of accurately identifying points of interest and the corresponding zones the users are located effectively (over 95% accuracy in the test set and approximately 80-90% accuracy in real-world scenario when used by untrained blind persons using the app), with high traffic areas (e.g., ticket booths, train queues) and areas with few distinguishable visual features (e.g., corridors) being the most prone for errors. False positives (detection of a zone when there is nothing to detect) is also observed to occur occasionally, which leads to incorrect audio information being provided to the user and poor user experience. False positives tend to occur more frequently when the position of the camera is leaning towards to ceiling or the ground and when the floor/ceiling has few distinguishable visual features.
+
 # Data storage
 
 The application does not store any data from the user. All video frames are analyzed in the user device and released from memory immediately after the analysis is complete.
 
 The only data that is relevant for this project is the data related to the training of the image recognition models used in the application.
-This data consists of hundreds of videos each representing a point of interest that is recognizable by the recognition model. 
+This data consists of thousands of images representing points of interest that are recognizable by the recognition model. 
 
 This data is available for download on XYZ.
-For a given location (e.g., Cais do Sodré Transportation Terminal), each recognizable point of interest is given an Id, which is the name of the folder where the videos of that point of interest are stored. This Id corresponds to the Id in the file views.json.
+For a given location (e.g., Cais do Sodré Transportation Terminal), each recognizable point of interest is given an Id, which is the name of the folder where the images of that point of interest are stored. This Id corresponds to the Id in the file views.json.
 
 # Conclusion and future work
+
+In conclusion, the developed application provides visually impaired users with a valuable solution for navigating public indoor spaces. Through the use of artificial intelligence and machine learning, the application utilizes the smartphone's camera to recognize and interpret surroundings, delivering descriptive audio content to guide users.
+
+Future work includes expanding recognition capabilities to cover diverse indoor environments, refining algorithms for improved accuracy and reducing false positives, and possibly incorporating additional features like real-time navigation guidance and voice commands. Continuous user feedback and usability enhancements will further optimize accessibility.
+
+In summary, this application exemplifies the potential of combining artificial intelligence, web technologies, and accessibility considerations to empower visually impaired individuals in navigating public indoor spaces. Ongoing development and user-centered design will ensure its continuous improvement and positive impact on the lives of users.
