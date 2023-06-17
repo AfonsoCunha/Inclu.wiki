@@ -46,7 +46,7 @@ The application does not store any data from the user. All video frames are anal
 The only data that is relevant for this project is the data related to the training of the image recognition models used in the application.
 This data consists of thousands of images representing points of interest that are recognizable by the recognition model. 
 
-This data is available for download on XYZ.
+This data is available for download [here](https://www.kaggle.com/datasets/afonsocunha/inclu).
 For a given location (e.g., Cais do Sodré Transportation Terminal), each recognizable point of interest is given an Id, which is the name of the folder where the images of that point of interest are stored. This Id corresponds to the Id in the file views.json.
 
 # Conclusion and future work
