@@ -8,7 +8,7 @@ The tests were carried out at the Cais do Sodré Transportation Terminal on June
 
 # Test participants
 
-The participant were two male adults, that are completely blind.
+The participant were two male adults, that are completely blind. The participants are ocasional users of the transportation terminal and had knowledge of some parts of the layout of the terminal (they are familiar with the train and subway areas, but not familiar with the ferry terminal).
 
 # Methodology
 
@@ -25,5 +25,8 @@ The following activities where carried out:
 
 ![test-2](https://github.com/AfonsoCunha/Inclu/assets/57078381/fe28dac8-e782-4731-ab89-844d550d8142)
 ![test-1](https://github.com/AfonsoCunha/Inclu/assets/57078381/0b912d88-b232-4298-a32c-6565bfb21edd)
+
+# Video of interview about the experience using the app
+
 
 
